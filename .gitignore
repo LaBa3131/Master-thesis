@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime logs
+*.log
+
+# Project data and generated outputs (code-only repository)
+data/
+*.tif
+*.tiff
+*.lif
+*.lifext
